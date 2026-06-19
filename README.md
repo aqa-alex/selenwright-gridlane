@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gridlane
 
 Router and load-balancer for the [Selenwright](https://github.com/aqa-alex/selenwright) browser-automation grid. Sits in front of N Selenwright backends and multiplexes Selenium WebDriver (HTTP), Playwright (WebSocket), and the side surfaces (VNC, logs, video, downloads, devtools, clipboard, artifact history) behind a single authenticated endpoint.
@@ -241,3 +242,5 @@ Published HTML reference: **https://aqa-alex.github.io/selenwright-gridlane/** (
 ## License
 
 Apache 2.0 — see [LICENSE](LICENSE).
+
+<!-- maintenance: ; -->
